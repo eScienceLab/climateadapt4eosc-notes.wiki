@@ -70,7 +70,9 @@ ESA’s [Deep Earth System Data Laboratory](https://earthsystemdatalab.net/), a 
 
 We should be thinking about how metadata is best suited to being queried by AI tools eg LLMs.
 
+### Science on Schema
 
+I think we should base our profiles on science-on-schema [Dataset](https://github.com/ESIPFed/science-on-schema.org/blob/main/guides/Dataset.md) as ro-crate is based on schema.org and it looks like Dataset covers a lot of the attributes we need. 
 
 ### INSPIRE 
 
