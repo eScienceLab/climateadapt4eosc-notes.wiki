@@ -18,7 +18,11 @@ Academics and project partners working on the development of the use case servic
 What are the requirements of the stakeholders?
 
 ## Data Collectors / Providers
-
+Those collecting or generating the data should have an easy to use system for inputing metadata and data provenance. 
 
 # User Stories
+
+As a **End User: UC3 - Home Buyer** I would like to understand the nature of the data that went into my risk report so I know how to interperate the results. Eg climate projection data - made using the most up-to-date model simulations however it cannot be 100% accurate, what is the uncertainity? 
+
+As a **End User: UC3 - Home Buyer** I would like to know that the models used to calculate my risk report have been properly tested and verified. 
 
