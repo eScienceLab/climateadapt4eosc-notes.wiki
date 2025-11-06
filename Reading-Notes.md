@@ -81,3 +81,13 @@ Metadata requirements for spatial data built upon ISO 19115 and 19119 standards.
 ## FAIR principles
 
 [Suggestions for extending the FAIR Principles based on a linguistic perspective on semantic interoperability](https://www.nature.com/articles/s41597-025-05011-x#Sec14),Vogt et al, (2025) *Nature*
+
+## D1.1 Requirement Analysis and CLIMATE-ADAPT4EOSC
+
+EOSC Federated nodes of data, promoting the usage of metadata standards (e.g. DCAT-AP 3.0.0 or EPOS-DCAT-AP 3.0)
+
+decommission/handover plans must be prepared before onboarding - do these plans need to be captured in the metadata?
+
+we can collaborate with Fair2Adapt, covering ontologies, RO-Crate packaging, and semantic artefact catalogues to strengthen interoperability and support AI-assisted service composition, namely for metadata descriptions.
+
+
