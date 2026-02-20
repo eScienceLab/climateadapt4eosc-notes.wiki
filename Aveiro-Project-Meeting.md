@@ -27,5 +27,17 @@ Our metadata should cover caveats, liability and disclaimer to UC Services.
 We should work with UC to define how users should provide "extra" input data eg. higher resolution soil data. What are the requirements to make this data useful? eg file format and structure. We should help with design of the form a user fills out when providing the extra information. Currently design idea is just free text fields...
 
  
+## TO DO: List and Discussion of available schemas and frameworks we could/should use
+
+i-Adopt
+
+DDI-CDI
+
+Crossiant
+
+DCAT 
+
+ODRL + DPV
+
 
 
