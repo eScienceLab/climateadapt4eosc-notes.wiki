@@ -8,7 +8,7 @@ This document gives an overview of activities in the CA4EOSC Project.
 
 <summary>Contents</summary>
 
-1. [Deliverables](../Deliverables)
+1. [Deliverables](https://github.com/eScienceLab/climateadapt4eosc-notes/wiki/Deliverables)
 2. [Upcoming Events, Outreach, and Talks](#upcoming-events-outreach-and-talks)
 3. [Development and Repositories](#development-and-repositories)
 4. [Crossover and Collaboration](#Crossover-and-Collaboration)
